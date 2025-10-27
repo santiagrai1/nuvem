@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oferta Nuvem Argentina — Descubrí todos los productos</title>
+  <meta name="description" content="Ingresá al catálogo completo de Nuvem Argentina. Envíos a todo el país. Promos activas por tiempo limitado." />
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
+  <style>
+    :root{
+      --bg:#0b0b0f;--card:#12121a;--accent:#6cf;--accent-2:#95f;--text:#f2f2f7;--muted:#b4b4c0;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg),#0e0e15);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    .wrap{max-width:720px;margin:0 auto;padding:20px}
+    header{position:sticky;top:0;backdrop-filter:saturate(160%) blur(10px);background:rgba(10,10,16,.6);border-bottom:1px solid rgba(255,255,255,.06);z-index:10}
+    header .row{display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+    .logo{display:flex;gap:10px;align-items:center}
+    .logo .dot{width:10px;height:10px;border-radius:999px;background:conic-gradient(from 180deg at 50% 50%, var(--accent), var(--accent-2))}
+    .logo span{font-weight:700;letter-spacing:.4px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;border:none;cursor:pointer;border-radius:14px;padding:14px 18px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#0a0a0f;box-shadow:0 8px 24px rgba(108,204,255,.25);transition:transform .08s ease, box-shadow .2s ease}
+    .cta:active{transform:translateY(1px);box-shadow:0 6px 18px rgba(108,204,255,.2)}
+    .cta--ghost{background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--text);box-shadow:none}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:20px}
+    .hero{padding:26px;margin:18px}
+    .hero h1{font-size:28px;line-height:1.1;margin:0 0 10px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}
+    .badge{padding:8px 10px;font-size:12px;border-radius:999px;background:#151522;border:1px solid rgba(255,255,255,.08);color:#cfd3ff}
+    .stack{display:grid;gap:12px;margin-top:16px}
+    .grid{display:grid;gap:12px;padding:18px}
+    .grid3{grid-template-columns:1fr}
+    .feat{padding:14px;border-radius:16px;border:1px solid rgba(255,255,255,.06);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.015))}
+    .feat h3{margin:0 0 6px;font-size:16px}
+    .feat p{margin:0;color:var(--muted);font-size:14px}
+    footer{padding:80px 20px 120px;color:var(--muted);text-align:center}
+    .sticky-cta{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;backdrop-filter:saturate(160%) blur(10px);background:rgba(10,10,16,.8);border-top:1px solid rgba(255,255,255,.08);display:flex;gap:10px;z-index:20}
+    .sticky-cta .cta{flex:1}
+    /* Desktop tweaks */
+    @media (min-width:740px){
+      .hero{padding:40px;margin:28px}
+      .hero h1{font-size:40px}
+      .grid3{grid-template-columns:repeat(3,1fr)}
+    }
+  </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !(function(f,b,e,v,n,t,s){
+      if(f.fbq) return; n=f.fbq=function(){ n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments) };
+      if(!f._fbq) f._fbq=n; n.push=n; n.loaded=!0; n.version='2.0';
+      n.queue=[]; t=b.createElement(e); t.async=!0; t.src=v;
+      s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s);
+    })(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2309052446221185');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=2309052446221185&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body>
+  <header>
+    <div class="row wrap">
+      <div class="logo">
+        <div class="dot"></div>
+        <span>Nuvem Argentina</span>
+      </div>
+      <!-- CTA header -->
+      <a class="cta" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">
+        Ver catálogo
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card hero">
+      <h1>Entrá al catálogo completo</h1>
+      <p>Productos en stock, envíos a todo el país y ofertas activas por tiempo limitado.</p>
+
+      <div class="badges">
+        <span class="badge">Stock actualizado</span>
+        <span class="badge">Pagos seguros</span>
+        <span class="badge">Envíos 24/48 h</span>
+      </div>
+
+      <!-- CTA hero principal -->
+      <div class="stack">
+        <a class="cta" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">
+          Ir al catálogo ahora
+        </a>
+        <a class="cta cta--ghost" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">
+          Ver promociones de hoy
+        </a>
+      </div>
+    </section>
+
+    <section class="grid grid3">
+      <div class="feat">
+        <h3>Ofertas</h3>
+        <p>Aprovechá descuentos semanales y combos especiales.</p>
+        <a class="cta" style="margin-top:10px" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">Ver ofertas</a>
+      </div>
+      <div class="feat">
+        <h3>Catálogo</h3>
+        <p>Explorá todas las categorías y encontrá lo que buscás.</p>
+        <a class="cta" style="margin-top:10px" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">Abrir catálogo</a>
+      </div>
+      <div class="feat">
+        <h3>Envíos</h3>
+        <p>Envíos rápidos a todo el país con seguimiento.</p>
+        <a class="cta" style="margin-top:10px" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">Calcular envío</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Nuvem Argentina — Todos los derechos reservados.
+  </footer>
+
+  <!-- Barra fija de CTA (mobile-first) -->
+  <div class="sticky-cta">
+    <a class="cta" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">Ver catálogo</a>
+    <a class="cta cta--ghost" href="https://www.nuvemargentina.com/collections/todos" target="_blank" rel="noopener noreferrer" data-cta="true">Promos</a>
+  </div>
+
+  <script>
+    // Año dinámico en el footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // URL de destino centralizada (por si querés cambiarla una sola vez)
+    const DEST_URL = "https://www.nuvemargentina.com/collections/todos";
+
+    // Asegura que TODOS los CTAs apunten y abran en nueva pestaña
+    document.querySelectorAll('[data-cta]').forEach(el => {
+      el.setAttribute('href', DEST_URL);
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener noreferrer');
+      el.classList.add('cta'); // por si agregás nuevos enlaces sin clase
+    });
+
+    // Delegación global: dispara ClickLanding ante cualquier click en botón/enlace marcado
+    document.addEventListener('click', function (ev) {
+      const el = ev.target.closest('[data-cta], .cta, button');
+      if (!el) return;
+
+      try {
+        // Dispara el evento personalizado de Meta (sin delay)
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'ClickLanding');
+        }
+      } catch (e) {
+        // silencioso
+      }
+
+      // Si es un botón sin href, abrimos la URL
+      if (el.tagName === 'BUTTON' || !el.getAttribute('href')) {
+        // Evita que un botón dentro de un form haga submit
+        ev.preventDefault();
+        window.open(DEST_URL, '_blank', 'noopener,noreferrer');
+      }
+      // Si es <a> con target _blank no evitamos el default (no hace falta delay)
+    }, { passive: false });
+  </script>
+</body>
+</html>
